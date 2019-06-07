@@ -12,4 +12,4 @@ The design that I am implementing was built off of the previous years v0.5 desig
 
 ## Schematics and PCBs
 
-![](/home/tanek.russell/Downloads/pcbVNA.png)
+
